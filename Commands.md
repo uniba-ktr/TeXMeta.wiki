@@ -1,6 +1,6 @@
 ## For Pictures
 
-### Location of picture files
+### Location of Picture Files
 
 All pictures must reside in either of the following three directories
 
@@ -8,7 +8,7 @@ All pictures must reside in either of the following three directories
   - `\meta/config/images/`
   - `\meta/images/`
 
-### Integrating one picture
+### Integrating One Picture
 
 Use the command `\image{#1}{#2}{#3}{#4}`, where
 
@@ -17,7 +17,7 @@ Use the command `\image{#1}{#2}{#3}{#4}`, where
   - `#3` is the caption, which is written below the picture
   - `#4` is the label to reference the picture in the text
 
-### Integrating two pictures
+### Integrating Two Pictures
 
 Use the command `\twofigures{#1}{#2}{#3}{#4}{#5}{#6}{#7}{#8}{#9}` to include two pictures side-by-side, where
 
@@ -32,3 +32,19 @@ Use the command `\twofigures{#1}{#2}{#3}{#4}{#5}{#6}{#7}{#8}{#9}` to include two
   - `#9` is the label to reference the both pictures in the text
 
 ## For Graphics
+
+### Location of Graphic Files
+
+All graphics must reside in either of the following two directories
+
+  - `graphic/`
+  - `\meta/exampleGraphic`
+
+### Integrating and Scaling a Graphic
+
+Use the command `\scaletikzimage{#1}{#2}{#3}{#4}`, where
+
+ 
+  - `#2` is the name of the picture file to include
+  - `#3` is the caption, which is written below the picture
+  - `#4` is the label to reference the picture in the text
