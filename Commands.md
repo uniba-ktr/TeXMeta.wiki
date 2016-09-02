@@ -44,7 +44,7 @@ All graphics must reside in either of the following two directories
 
 Use the command `\scaletikzimage{#1}{#2}{#3}{#4}`, where
 
- 
-  - `#2` is the name of the picture file to include
-  - `#3` is the caption, which is written below the picture
-  - `#4` is the label to reference the picture in the text
+  - `#1` is the name of the graphic file to include
+  - `#2` is the caption, which is written below the graphic
+  - `#3` is the label to reference the graphic in the text
+  - `#4` defines scale factor of the graphic in the output file
