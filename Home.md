@@ -1,6 +1,6 @@
 # TeXMeta wiki
 
-## [[Defined Commands|Defined_Commands]]
+## [[Defined Commands|Commands]]
 
 ## [[Testing|Testing]] 
 
