@@ -2,8 +2,9 @@
 
 ## [[Defined Commands|Commands]]
 
-  - [[Integrating one picture|Commands#integrating-one-picture]]
-  - [[Integrating two pictures|Commands#integrating-two-pictures]]
+  - [[Integrating One Picture|Commands#integrating-one-picture]]
+  - [[Integrating Two Pictures|Commands#integrating-two-pictures]]
+  - [[Integrating and Scaling a Graphic|Commands#integrating-and-scaling-a-graphic]]
 
 ## [[Testing|Testing]] 
 
