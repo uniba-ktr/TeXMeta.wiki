@@ -1,3 +1,5 @@
+For updating the repositories run the following script 
+
 ```[bash]
 #!/bin/bash
 REPOS="SemiTeX PresTeX ProjTeX ThesTeX PostTeX"
