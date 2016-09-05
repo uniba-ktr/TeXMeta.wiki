@@ -20,26 +20,17 @@ sed -i "s/base\ =\ \./base\ =\ \.\./g" ThesTeX/Makefile
 sed -i "s/base\ =\ \./base\ =\ \.\./g" PostTeX/Makefile
 
 cd SemiTeX
-make prepare
-make all
+make
 
-cd ..
-cd PresTeX
-make prepare
-make all
+cd ../PresTeX
+make
 
-cd ..
-cd ProjTeX
-make prepare
-make all
+cd ../ProjTeX
+make
 
-cd ..
-cd ThesTeX
-make prepare
-make all
+cd ../ThesTeX
+make
 
-cd ..
-cd PostTeX
-make prepare
-make all
+cd ../PostTeX
+make
 ```
