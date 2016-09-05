@@ -7,11 +7,11 @@ sudo rm -rf TestTex
 mkdir TestTex
 cd TestTex
 
-git clone git@github.com:uniba-ktr/SemiTeX.git
-git clone git@github.com:uniba-ktr/PresTeX.git
-git clone git@github.com:uniba-ktr/ProjTeX.git
-git clone git@github.com:uniba-ktr/ThesTeX.git
-git clone git@github.com:uniba-ktr/PostTeX.git
+git clone --depth 1 git@github.com:uniba-ktr/SemiTeX.git
+git clone --depth 1 git@github.com:uniba-ktr/PresTeX.git
+git clone --depth 1 git@github.com:uniba-ktr/ProjTeX.git
+git clone --depth 1 git@github.com:uniba-ktr/ThesTeX.git
+git clone --depth 1 git@github.com:uniba-ktr/PostTeX.git
 
 sed -i "s/base\ =\ \./base\ =\ \.\./g" SemiTeX/Makefile
 sed -i "s/base\ =\ \./base\ =\ \.\./g" PresTeX/Makefile
